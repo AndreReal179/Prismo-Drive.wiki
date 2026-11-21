@@ -1,0 +1,1 @@
+<sub>Prismo Drive · Prismo Lab · [Baixar](https://github.com/AndreReal179/Prismo-Drive/releases/latest) · [Privacidade](https://andrereal179.github.io/Prismo-Drive/privacidade.html) · [Termos](https://andrereal179.github.io/Prismo-Drive/termos.html)</sub>
